@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-26T06:00:00Z",
+  "generated_at": "2026-11-29T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
-    "started": 29,
+    "started": 30,
     "cases": 5,
     "filed": 3,
     "outcomes": {
@@ -14,7 +14,7 @@
     }
   },
   "funnel": {
-    "started": 29,
+    "started": 30,
     "cases": 5,
     "pronto": 3,
     "q71": 1,
