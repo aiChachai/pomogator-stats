@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T06:00:00Z",
+  "generated_at": "2026-12-04T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
-    "started": 30,
-    "cases": 6,
+    "started": 31,
+    "cases": 7,
     "filed": 3,
     "outcomes": {
       "approved": null,
@@ -14,15 +14,15 @@
     }
   },
   "funnel": {
-    "started": 30,
-    "cases": 6,
+    "started": 31,
+    "cases": 7,
     "pronto": 3,
     "q71": 1,
     "dpn": 0,
     "outcome": 0
   },
   "by_type": {
-    "A": null,
+    "A": 5,
     "B": null,
     "C": null
   },
@@ -58,8 +58,8 @@
   "waiting_at_start": {
     "unit": "business_days",
     "median": {
-      "value": 219.5,
-      "n": 6
+      "value": 142,
+      "n": 7
     },
     "buckets": [
       {
