@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T06:00:00Z",
+  "generated_at": "2026-12-07T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
     "started": 32,
     "cases": 7,
-    "filed": 3,
+    "filed": 4,
     "outcomes": {
       "approved": null,
       "denied": null,
@@ -16,7 +16,7 @@
   "funnel": {
     "started": 32,
     "cases": 7,
-    "pronto": 3,
+    "pronto": 4,
     "q71": 1,
     "dpn": 0,
     "outcome": 0
@@ -50,6 +50,15 @@
       "started": 9,
       "completed": 1,
       "documents": 1,
+      "filed": 1,
+      "responses": 0,
+      "outcomes": 0
+    },
+    {
+      "week_end": "2026-12-06T21:00:00-03:00",
+      "started": 2,
+      "completed": 2,
+      "documents": 2,
       "filed": 1,
       "responses": 0,
       "outcomes": 0
