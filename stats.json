@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T06:00:00Z",
+  "generated_at": "2026-12-24T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
@@ -17,7 +17,7 @@
     "started": 39,
     "cases": 9,
     "pronto": 6,
-    "q71": 1,
+    "q71": 2,
     "dpn": 0,
     "outcome": 0
   },
