@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T06:00:00Z",
+  "generated_at": "2026-12-28T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
@@ -79,6 +79,15 @@
       "documents": 0,
       "filed": 0,
       "responses": 1,
+      "outcomes": 0
+    },
+    {
+      "week_end": "2026-12-27T21:00:00-03:00",
+      "started": 2,
+      "completed": 1,
+      "documents": 0,
+      "filed": 1,
+      "responses": 0,
       "outcomes": 0
     }
   ],
