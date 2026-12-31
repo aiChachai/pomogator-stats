@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T06:00:00Z",
+  "generated_at": "2026-12-31T06:00:00Z",
   "since": "2026-11",
   "min_cell": 5,
   "totals": {
     "started": 44,
     "cases": 12,
-    "filed": 8,
+    "filed": 9,
     "outcomes": {
       "approved": null,
       "denied": null,
@@ -16,7 +16,7 @@
   "funnel": {
     "started": 44,
     "cases": 12,
-    "pronto": 8,
+    "pronto": 9,
     "q71": 2,
     "dpn": 0,
     "outcome": 0
